@@ -2,11 +2,10 @@
 import { technologies } from "@/app/data/tec";
 import TechnologyCard from "@/app/components/TecnologyCard";
 import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
-import "swiper/css/pagination";
-import "swiper/css/navigation";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
-
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
 export default function Tecnology() {
   return (
     <>

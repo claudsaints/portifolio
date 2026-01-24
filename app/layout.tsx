@@ -5,6 +5,7 @@ import "./globals.css";
 import favicon from "@/app/favicon.ico";
 import Navigation from "@/app/components/Navigation";
 import {Orbitron} from "next/font/google";
+import CanvasCursor from "./components/CanvasCursor";
 
 
 const orbitron = Orbitron({
@@ -46,6 +47,7 @@ export default function RootLayout({
         
       >
         <Navigation />
+        <CanvasCursor/>
         {children}
         <SocialMedia />
       </body>

@@ -1,14 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 import { motion } from "framer-motion";
-
 import { EffectParticles } from "./components/EffectParticles";
 
 export default function Home() {
   return (
     <>
       <EffectParticles />
-      <main className="container h-2/4 mx-auto my-auto flex flex-col items-center justify-center lg:mb-0 lg:mx-auto md:my-20  sm:mb-0">
+      <main className="container h-2/4 mx-auto my-auto flex flex-col items-center justify-center lg:mb-0 lg:mx-auto md:my-20  sm:mb-0 landscape-mobile:my-28">
         <motion.h1
           className="text-8xl font-bold text-center text-glow uppercase font-tysla"
           initial={{ opacity: 0, y: -50 }}

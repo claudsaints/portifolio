@@ -1,5 +1,31 @@
 export const projects = [
   {
+    id: 11,
+    title: 'Vesta',
+    description: 'Um sistema inteligente de detecção de quedas para idosos, desenvolvido com o objetivo de promover segurança e bem-estar.',
+    repoUrl: 'https://github.com/Steel-Hard/VESTA',
+    technologies: 'React Native, CircuitPython, Esp32, Node.js, MongoDB, Express, Figma',
+    thumbnail: 'logo_vest' ,
+    youtube: "https://youtu.be/1EGU-Yw5Vlw?si=0I3iODDCZII9JZ4R"
+  },
+  {
+    id: 10,
+    title: 'Fitway',
+    description: 'Aplicativo mobile com foco no aprendizado de exercícios físicos.',
+    repoUrl: 'https://github.com/claudsaints/fitway',
+    technologies: 'React Native, Node.js, MongoDB, MySql, Express, Figma',
+    thumbnail: 'logo_fitw' ,
+   
+  },
+  {
+    id: 7,
+    title: 'ScrumFlow',
+    description: 'Sistema de gerenciamento de projetos inspirado no Trello, com metodologia Scrum.',
+    repoUrl: 'https://github.com/claudsaints/scrumflow_backend',
+    technologies: 'Angular, Java, Spring, NodeJs, RabbitMQ, PostgreSQL, MongoDb',
+    thumbnail: 'logo_scfl' 
+  },
+  {
     id: 9,
     title: 'LabWind',
     description: 'Plataforma de visualização de dados meteorológicos em parceria com o laboratório LabWind/UNIFEI.',
@@ -9,15 +35,7 @@ export const projects = [
     thumbnail: 'logo_labw' ,
     youtube: "https://youtu.be/SNvCKSIZHP4?si=maEajEtiZDSL3rbF"
   },
-  {
-    id: 7,
-    title: 'ScrumFlow',
-    description: 'Sistema de gerenciamento de projetos inspirado no Trello, com metodologia Scrum.',
-    repoUrl: 'https://github.com/claudsaints/scrumflow_backend',
-    technologies: 'Java, Spring, PostgreSQL, Scrum',
-    thumbnail: 'logo_scfl' 
-  },
-  {
+  { 
     id: 1,
     title: 'Vital-U',
     description: "Uma aplicação completa para gestão de calorias, desenvolvida com foco na saúde e bem-estar.",
