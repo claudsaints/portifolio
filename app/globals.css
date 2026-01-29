@@ -38,12 +38,16 @@ p{
   @apply flex justify-between z-10 bg-transparent;
 
   button {
-    @apply text-[1.1rem] font-sans uppercase px-[6px] py-[10px];
+    @apply text-[1.1rem] font-tysla tracking-wide uppercase px-[6px] py-[10px];
   }
 
   svg {
     @apply cursor-pointer;
   }
+}
+
+.navigation-bar button{
+  @apply text-glow
 }
 
 

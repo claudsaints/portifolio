@@ -4,14 +4,13 @@ import SocialMedia from "@/app/components/SocialMedia";
 import "./globals.css";
 import favicon from "@/app/favicon.ico";
 import Navigation from "@/app/components/Navigation";
-import {Orbitron} from "next/font/google";
+import { Orbitron } from "next/font/google";
 import CanvasCursor from "./components/CanvasCursor";
-
 
 const orbitron = Orbitron({
   variable: "--font-orbitron",
   subsets: ["latin"],
-})
+});
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -41,13 +40,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${tysla.variable} ${orbitron.variable} antialiased`}>
-      <link rel="icon" href="/favicon.ico" sizes="any" />
-      <body
-        
-      >
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} ${tysla.variable} ${orbitron.variable} antialiased`}
+    >
+      <link rel="icon" href="/favicon.ico" type="image/svg+xml" sizes="any" />
+      <link rel="/apple-touch-icon.png" href="/apple-touch-icon.png" />
+      <body>
         <Navigation />
-        <CanvasCursor/>
+        <CanvasCursor />
         {children}
         <SocialMedia />
       </body>

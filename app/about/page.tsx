@@ -26,9 +26,9 @@ export default function About() {
           Entre os projetos que mais me orgulho estão:
         </p>
         <ul className="list-disc list-inside mb-3 text-lg  ">
-          <li><span className="font-semibold text-c_glow">LabWind</span> — Plataforma de visualização de dados meteorológicos em parceria com o laboratório LabWind. <a href="https://github.com/Steel-Hard/LabWind" target="_blank" className="underline text-c_red">Ver no GitHub</a></li>
+          <li><span className="font-semibold text-c_glow">Vesta</span> — Sistema de monitoramento e detecção de quedas com foco em idosos. Um projeto feito em equipe onde foi desenvolvido um dispositivo vestivel similar a um relógio com o microcontrolador esp32 c3 mini, e um aplicativo mobile para monitoramento. <a href="https://github.com/steel-hard/VESTA" target="_blank" className="underline text-c_red">Ver no GitHub</a></li>
           <li><span className="font-semibold text-c_glow">ScrumFlow</span> — Sistema de gerenciamento de projetos inspirado no Trello, com metodologia Scrum, backend em Java, Spring. <a href="https://github.com/claudsaints/scrumflow_backend" target="_blank" className="underline text-c_red">Ver no GitHub</a></li>
-          <li><span className="font-semibold text-c_glow">Steel Brain</span> — Bot do Discord integrado à IA para geração de imagens e textos, utilizando APIs de inteligência artificial. <a href="https://github.com/claudsaints/steel_brain" target="_blank" className="underline text-c_red">Ver no GitHub</a></li>
+          <li><span className="font-semibold text-c_glow">LabWind</span> — Plataforma de visualização de dados meteorológicos em parceria com o laboratório LabWind. <a href="https://github.com/Steel-Hard/LabWind" target="_blank" className="underline text-c_red">Ver no GitHub</a></li>
         </ul>
         <p className="mb-3 text-lg leading-relaxed">
           Estou sempre em busca de novos aprendizados, tendências e melhores práticas. Meu objetivo é contribuir para projetos que impactem positivamente pessoas e negócios, evoluindo junto com a tecnologia.

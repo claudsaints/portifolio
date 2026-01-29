@@ -41,14 +41,17 @@ function ProjectCard({ project }: ProjectProps) {
           target="_blank"
           rel="noreferrer"
         >
-          <h2 className="text-3xl mt-4 uppercase font-bold ">{title}</h2>
+          <h2 className="text-3xl mt-4 mb-2 uppercase font-bold ">{title}</h2>
         </a>
-        <p className="mt-2 h-12 text-md  font-semibold font-gest">
-          Tecnologias: {technologies}
-        </p>
-        <p className="mt-2 mb-2 text-justify min-h-[5rem] w-full">
-          {description}
-        </p>
+        <div className="flex-grow h-auto mb-2">
+          
+          <p className=" text-justify  font-semibold font-gest">
+            Tecnologias: {technologies}
+          </p>
+          <p className=" text-justify min-h-[5rem] w-full">
+            {description}
+          </p>
+        </div>
         <div className=" flex justify-left space-x-6 w-full">
           {deployUrl && (
             <a

@@ -15,7 +15,7 @@ export default function Navigation() {
 
       <Link href="/">
         <button
-          className={`text-[1.1rem]  uppercase px-[6px] py-[10px] transition-all duration-300 ${isActive('/')}`}
+          className={`text-[1.1rem] uppercase px-[6px] py-[10px] transition-all duration-300 ${isActive('/')}`}
         >
           Home
         </button>
