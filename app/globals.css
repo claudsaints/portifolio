@@ -93,6 +93,10 @@ p{
    .header-image {
     @apply bg-[#0d1116];
   }
+
+  .button:hover{
+    @apply text-black
+  }
 }
 /* DARK */
 
@@ -111,6 +115,14 @@ p{
   .items-container {
     @apply px-[5%];
   }
+}
+
+.button{
+  @apply bg-glow rounded-md p-1 text-lg flex items-center text-white
+}
+
+.button:hover{
+  @apply bg-c_glow text-black
 }
 
 .projects-container {

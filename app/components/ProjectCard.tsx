@@ -3,6 +3,16 @@
 import { FaLink, FaGithub, FaYoutube } from "react-icons/fa";
 import { useMemo } from "react";
 import Image from "next/image";
+import Badge from "./Badge";
+
+
+
+interface Technology {
+  name: string;
+  color: string;
+  logo: string;
+}
+
 
 interface ProjectProps {
   project: {
@@ -11,11 +21,13 @@ interface ProjectProps {
     description: string;
     deployUrl?: string;
     repoUrl: string;
-    technologies: string;
+    technologies: Technology [];
     thumbnail: string;
     youtube?: string;
   };
 }
+
+
 
 function ProjectCard({ project }: ProjectProps) {
   const { title, description, deployUrl, repoUrl, technologies, thumbnail,youtube } =
@@ -45,22 +57,24 @@ function ProjectCard({ project }: ProjectProps) {
         </a>
         <div className="flex-grow h-auto mb-2">
           
-          <p className=" text-justify  font-semibold font-gest">
-            Tecnologias: {technologies}
+          <p className=" flex flex-wrap gap-2 mt-2 mb-2 font-bold">
+            Tecnologias: {
+              technologies.map((p,i) => <Badge key={i} color={p.color} label={p.name} logo={p.logo} style="for-the-badge" />)
+            }
           </p>
           <p className=" text-justify min-h-[5rem] w-full">
             {description}
           </p>
         </div>
-        <div className=" flex justify-left space-x-6 w-full">
+        <div className=" flex justify-left space-x-4 w-full">
           {deployUrl && (
             <a
               href={deployUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-lg flex items-center"
+              className="button"
             >
-              <FaLink className="mr-2" /> Ver Site
+              <FaLink className="mx-1" /> Ver Site
             </a>
           )}
           {repoUrl && (
@@ -68,9 +82,9 @@ function ProjectCard({ project }: ProjectProps) {
               href={repoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-lg  flex items-center"
+              className="button"
             >
-              <FaGithub className="mr-2" /> Repositório
+              <FaGithub className="mx-1" /> Repositório
             </a>
           )}
             {youtube && (
@@ -78,9 +92,9 @@ function ProjectCard({ project }: ProjectProps) {
               href={youtube}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-lg  flex items-center"
+              className="button"
             >
-              <FaYoutube className="mr-2" /> Vídeo
+              <FaYoutube className="mx-1" /> Vídeo
             </a>
           )}
         </div>
