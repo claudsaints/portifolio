@@ -4,15 +4,12 @@ import { FaLink, FaGithub, FaYoutube } from "react-icons/fa";
 import { useMemo } from "react";
 import Image from "next/image";
 import Badge from "./Badge";
-
-
+import { IconType } from "react-icons";
 
 interface Technology {
   name: string;
-  color: string;
-  logo: string;
+  icon: IconType;
 }
-
 
 interface ProjectProps {
   project: {
@@ -21,17 +18,22 @@ interface ProjectProps {
     description: string;
     deployUrl?: string;
     repoUrl: string;
-    technologies: Technology [];
+    technologies: Technology[];
     thumbnail: string;
     youtube?: string;
   };
 }
 
-
-
 function ProjectCard({ project }: ProjectProps) {
-  const { title, description, deployUrl, repoUrl, technologies, thumbnail,youtube } =
-    project;
+  const {
+    title,
+    description,
+    deployUrl,
+    repoUrl,
+    technologies,
+    thumbnail,
+    youtube,
+  } = project;
 
   //memorização
   const renderedProject = useMemo(() => {
@@ -56,17 +58,15 @@ function ProjectCard({ project }: ProjectProps) {
           <h2 className="text-3xl mt-4 mb-2 uppercase font-bold ">{title}</h2>
         </a>
         <div className="flex-grow h-auto mb-2">
-          
-          <p className=" flex flex-wrap gap-2 mt-2 mb-2 font-bold">
-            Tecnologias: {
-              technologies.map((p,i) => <Badge key={i} color={p.color} label={p.name} logo={p.logo} style="for-the-badge" />)
-            }
+          <p className="flex flex-wrap gap-2 mt-2 mb-2 font-bold">
+            Tecnologias:
+            {technologies.map((tech, i) => (
+              <Badge key={i} label={tech.name} icon={tech.icon} />
+            ))}
           </p>
-          <p className=" text-justify min-h-[5rem] w-full">
-            {description}
-          </p>
+          <p className="text-justify min-h-[5rem] w-full">{description}</p>
         </div>
-        <div className=" flex justify-left space-x-4 w-full">
+        <div className="flex justify-left space-x-4 w-full">
           {deployUrl && (
             <a
               href={deployUrl}
@@ -87,7 +87,7 @@ function ProjectCard({ project }: ProjectProps) {
               <FaGithub className="mx-1" /> Repositório
             </a>
           )}
-            {youtube && (
+          {youtube && (
             <a
               href={youtube}
               target="_blank"

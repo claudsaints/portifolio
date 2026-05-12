@@ -2,19 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
-
 body {
   @apply m-0 font-sans text-[1.1rem] antialiased h-screen w-screen;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-
 code {
   @apply font-mono text-[1rem] !important;
 }
-
-
 
 a {
   @apply no-underline;
@@ -24,13 +20,19 @@ a:hover {
   @apply text-glow transition-all duration-[150ms] ease-in-out;
 }
 
-
-p, a, h1, h2, h3, h4, h5, label, button {
-  @apply text-black font-sans
+p,
+a,
+h1,
+h2,
+h3,
+h4,
+h5,
+label,
+button {
+  @apply text-black font-sans;
 }
 
-
-p{
+p {
   @apply text-[1.1rem] font-gest;
 }
 
@@ -46,16 +48,13 @@ p{
   }
 }
 
-.navigation-bar button{
-  @apply text-glow
+.navigation-bar button {
+  @apply text-glow;
 }
-
-
 
 .container {
   @apply mt-[64px] w-full flex flex-col items-center justify-center;
 }
-
 
 .header-image {
   @apply w-full h-[450px];
@@ -66,7 +65,7 @@ p{
 }
 
 .social-media {
-  @apply absolute bottom-2/4 top-2/4 opacity-100 right-0 flex flex-col items-center gap-4 bg-glow h-28 py-2 px-4 rounded-tl-lg rounded-bl-lg  lg:opacity-100 ;
+  @apply absolute bottom-2/4 top-2/4 opacity-100 right-0 flex flex-col items-center gap-4 bg-glow h-28 py-2 px-4 rounded-tl-lg rounded-bl-lg  lg:opacity-100;
 }
 
 /* Items Container */
@@ -84,29 +83,33 @@ p{
     @apply text-glow transition-all duration-[150ms] ease-in-out;
   }
 
- 
-
-  p,  a,  h1,  h2, h3, h4, h5, label, button {
+  p,
+  a,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  label,
+  button {
     @apply text-white;
   }
 
-   .header-image {
+  .header-image {
     @apply bg-[#0d1116];
   }
 
-  .button:hover{
-    @apply text-black
+  .button:hover {
+    @apply text-black;
   }
 }
 /* DARK */
 
 /* Light Mode */
 
-
-  a:hover {
-    @apply text-glow transition-all duration-[150ms] ease-in-out;
-  }
-
+a:hover {
+  @apply text-glow transition-all duration-[150ms] ease-in-out;
+}
 
 /* Light Mode */
 
@@ -117,12 +120,27 @@ p{
   }
 }
 
-.button{
-  @apply bg-glow rounded-md p-1 text-lg flex items-center text-white
+.button {
+  @apply bg-black rounded-md p-1 text-lg flex items-center text-white;
 }
 
-.button:hover{
-  @apply bg-c_glow text-black
+.button:hover {
+  @apply bg-gray-950 text-gray-50;
+}
+
+.badge {
+  @apply flex items-center gap-2
+        rounded-md
+         dark:border-zinc-700
+        bg-glow dark:bg-zinc-900
+        px-3 py-1
+        text-xs font-medium
+        text-white dark:text-zinc-200
+        transition-all duration-200
+        hover:border-cyan-500
+        hover:text-cyan-500
+        dark:hover:border-cyan-400
+        dark:hover:text-cyan-400;
 }
 
 .projects-container {
